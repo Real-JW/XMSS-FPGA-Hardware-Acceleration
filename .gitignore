@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+venv/
+
+# General logs and temp files
+*.log
+*.jou
+*.pb
+*.str
+*.backup.log
+
+# Vivado / Xilinx generated data
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+
+# Keep source project files, ignore generated internals under project dir
+xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.cache/
+xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.runs/
+xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.sim/
+xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.hw/
+xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.ip_user_files/
