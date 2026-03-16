@@ -65,3 +65,16 @@ git add .
 git commit -m "Clean tracked artifacts and add gitignore"
 git push
 ```
+
+## Citation
+
+If you use this repository in research or publications, please cite:
+
+```bibtex
+@inproceedings{ennis2026xmssfpga,
+	title     = {Hardware Acceleration of XMSS for CNSA 2.0 Migration on Low-Cost FPGAs},
+	author    = {Joshua Ennis and Jiawen Wu and Jeyavijayan Rajendran},
+	booktitle = {Government Microcircuit Applications \& Critical Technology Conference (GOMACTECH)},
+	year      = {2026}
+}
+```
