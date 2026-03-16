@@ -23,8 +23,11 @@ venv/
 *.ip_user_files/
 
 # Keep source project files, ignore generated internals under project dir
+xmss_fips_205_UART_vivado_project/min_area_pfile.tmp
+xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.gen/
 xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.cache/
 xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.runs/
 xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.sim/
 xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.hw/
 xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.ip_user_files/
+xmss_fips_205_UART_vivado_project/xmss_fips_205_UART_vivado_project.srcs/utils_1/imports/synth_1/*.dcp
